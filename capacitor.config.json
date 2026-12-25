@@ -1,0 +1,7 @@
+{
+  "appId": "my.id.ryanda.breakwater",
+  "appName": "Breakwater",
+  "webDir": "dist",
+  "server": {"androidScheme": "https"},
+  "android": {"allowMixedContent": false, "webContentsDebuggingEnabled": false}
+}

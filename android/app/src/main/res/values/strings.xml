@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Breakwater</string>
+    <string name="title_activity_main">Breakwater</string>
+    <string name="package_name">my.id.ryanda.breakwater</string>
+    <string name="custom_url_scheme">my.id.ryanda.breakwater</string>
+</resources>
